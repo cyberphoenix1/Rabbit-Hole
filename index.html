@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Science Talks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">SCITALKS</div>
+
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="#">News</a>
+        <a href="#">Forum</a>
+      </nav>
+
+      <div class="profile">
+        <div class="avatar" id="avatar">P</div>
+
+        <div class="profile-dropdown" id="profileDropdown">
+          <label class="profile-label">Name</label>
+          <input type="text" id="nameInput" value="Person">
+
+          <div class="profile-level">Level: Beginner</div>
+
+          <button class="save-btn" id="saveName">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="more-menu">
+      <button class="more-btn" id="moreBtn">:</button>
+
+      <div class="more-dropdown" id="moreDropdown">
+        <a href="#">Profile</a>
+        <a href="#">News</a>
+        <a href="#">Forum</a>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <a href="#">Physics</a>
+        <a href="#">Chemistry</a>
+        <a href="#">Mathematics</a>
+      </nav>
+    </aside>
+  </header>
+
+  <main>
+    <blockquote class="quote">
+      <span>Somewhere, something incredible</span>
+      <span>is waiting to be known.</span>
+    </blockquote>
+
+    <section class="concept card">
+      <div class="concept-content">
+        <div class="concept-label">An interesting concept</div>
+
+        <div class="concept-text">
+          <p>
+            Every modern digital transaction relies on particles doing something that should be impossible.
+            Inside the chips that move your money, electrons routinely pass through barriers they do not have enough energy to cross. 
+            No loophole. 
+            No cheating. 
+            They just… appear on the other side. This is called quantum tunneling.
+          </p>
+            
+          <p>
+            If electrons obeyed “common sense,” computers would need more power than entire cities, 
+            smartphones would melt in your hand, and high-frequency trading would crawl like a bored snail.
+            Markets move at light speed because physics quietly breaks its own rules.
+          </p>
+
+          <p>
+            So when money transfers in milliseconds, it’s not software magic. It’s the universe shrugging and saying, “probability > logic.” 💸⚛️
+          </p>
+
+        </div>
+
+        <div class="concept-prompt">
+          Now, a question for you:
+        </div>
+
+        <p class="concept-question">
+          If the global economy only works because reality allows impossibilities…
+          what other “impossible” things are you assuming can never work?
+        </p>
+
+        <textarea class="concept-input" placeholder="Write what you think…"></textarea>
+      </div>
+
+      <div class="concept-image">
+        <img src="images/concept.png" alt="Concept illustration">
+      </div>
+    </section>
+
+    <section class="qotw">
+      <h2>Question of the Week</h2>
+
+      <p class="qotw-question">
+        Which of these is constantly raining down on your body right now, passing through you without leaving a trace?
+      </p>
+
+      <div class="qotw-options">
+        <button data-correct="false">Gamma rays from the Sun</button>
+        <button data-correct="false">Dark matter particles</button>
+        <button data-correct="true">Neutrino from nuclear reactions</button>
+        <button data-correct="false">Cosmic Dust</button>
+      </div>
+
+      <div class="qotw-solution" id="solution">
+        <h3>Solution</h3>
+        <a
+          href="https://en.wikipedia.org/wiki/Neutrino"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Learn more about neutrinos on Wikipedia →
+        </a>
+      </div>
+    </section>
+    
+    <section class="innovations card">
+      <h2>Innovations</h2>
+
+      <div class="innovations-container">
+        <a href="https://www.youtube.com/" target="_blank" class="innovation-item">
+          <img src="images/concept.png" alt="Video 1 thumbnail">
+          <p>Self-Healing Materials</p>
+        </a>
+
+        <a href="https://www.youtube.com/" target="_blank" class="innovation-item">
+          <img src="images/concept.png" alt="Video 2 thumbnail">
+          <p>Fusion Energy Breakthrough</p>
+        </a>
+
+        <a href="https://www.youtube.com/" target="_blank" class="innovation-item">
+          <img src="images/concept.png" alt="Video 3 thumbnail">
+          <p>AI in Drug Discovery</p>
+        </a>
+        
+        <a href="https://www.youtube.com/" target="_blank" class="innovation-item">
+          <img src="images/concept.png" alt="Video 4 thumbnail">
+          <p>Nanobots in Medical Science</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

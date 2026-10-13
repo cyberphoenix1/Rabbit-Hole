@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start the Journey</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Space+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="start.css">
+  <script src="start.js" defer></script>
+</head>
+
+<body>
+  <p class="Question">So, what are you curious about today?</p>
+
+  <div class="Subjects">
+
+    <label class="option" style="--accent:#38bdf8" data-subject="physics">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-physics">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" />
+          <ellipse cx="12" cy="12" rx="9.5" ry="4" />
+          <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)" />
+          <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)" />
+        </svg>
+        <span class="option-text">Physics</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#4ade80" data-subject="biology">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-biology">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M6 3c0 6 12 6 12 12" />
+          <path d="M18 21c0-6-12-6-12-12" />
+          <path d="M7.5 6.2h3M9 9h3M10.5 11.8h3M12 14.6h3M13.5 17.4h3" />
+        </svg>
+        <span class="option-text">Biology</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#f59e0b" data-subject="chemistry">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-chemistry">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9.5 3h5" />
+          <path d="M10.2 3v6.2L4.8 19a1.5 1.5 0 0 0 1.3 2.2h11.8a1.5 1.5 0 0 0 1.3-2.2l-5.4-9.8V3" />
+          <path d="M7.2 15.5h9.6" />
+          <circle cx="10.2" cy="17.6" r="0.5" fill="currentColor" stroke="none" />
+          <circle cx="13.4" cy="18.6" r="0.5" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="option-text">Chemistry</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#a855f7" data-subject="astronomy">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-astronomy">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="11" cy="12" r="5.5" />
+          <ellipse cx="11" cy="12" rx="9.5" ry="2.4" transform="rotate(-18 11 12)" />
+          <path d="M19.5 4.5l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="option-text">Astronomy &amp; Space</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#f472b6" data-subject="mathematics">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-mathematics">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <path d="M8 12c-1.8 0-3.2 1.8-3.2 4S6.2 20 8 20s3.2-4 3.2-8-1.4-8-3.2-8S4.8 5.8 4.8 8" />
+          <path d="M12 12c1.8 0 3.2-1.8 3.2-4S16.8 4 15 4s-3.2 4-3.2 8 1.4 8 3.2 8 3.2-1.8 3.2-4" />
+        </svg>
+        <span class="option-text">Mathematics</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#2dd4bf" data-subject="earth">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-earth">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M3 12h18" />
+          <path d="M12 3c3 3 3 15 0 18" />
+          <path d="M12 3c-3 3-3 15 0 18" />
+          <path d="M4.5 7.5c4.5 2 10.5 2 15 0" />
+          <path d="M4.5 16.5c4.5-2 10.5-2 15 0" />
+        </svg>
+        <span class="option-text">Earth &amp; Climate</span>
+      </span>
+    </label>
+
+    <label class="option" style="--accent:#60a5fa" data-subject="technology">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-technology">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="7" y="7" width="10" height="10" rx="1.5" />
+          <circle cx="12" cy="12" r="2" />
+          <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.5 5.5l2 2M16.5 16.5l2 2M18.5 5.5l-2 2M7.5 16.5l-2 2" />
+        </svg>
+        <span class="option-text">Technology</span>
+      </span>
+    </label>
+
+    <label class="option option-surprise" style="--accent:#facc15" data-subject="surprise">
+      <input type="radio" class="option-check" name="chosen-option" id="opt-surprise">
+      <span class="option-card">
+        <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="4" width="16" height="16" rx="3.5" />
+          <circle cx="8.3" cy="8.3" r="1.1" fill="currentColor" stroke="none" />
+          <circle cx="15.7" cy="8.3" r="1.1" fill="currentColor" stroke="none" />
+          <circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none" />
+          <circle cx="8.3" cy="15.7" r="1.1" fill="currentColor" stroke="none" />
+          <circle cx="15.7" cy="15.7" r="1.1" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="option-text">Surprise Me</span>
+      </span>
+    </label>
+
+  </div>
+</body>
+
+</html>

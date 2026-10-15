@@ -76,16 +76,23 @@ backBtn.addEventListener('click', () => {
   if (!viewport || !track || !prevBtn || !nextBtn) return;
  
   // 💡 PLACEHOLDER FOR YOUR YOUTUBE DATA API V3 KEY:
-  // Drop your API Key here. If left default, the layout gracefully keeps our smart defaults.
   const YOUTUBE_API_KEY = 'YOUR_API_KEY';
 
-  const VISIBLE = 3.25;
   const GAP = 32; // Syncs with 2rem space assignments
   const cards = Array.from(track.querySelectorAll('.video-card'));
   const total = cards.length;
-  const maxIndex = total - Math.floor(VISIBLE);
   let currentIndex = 0;
  
+  // Dynamic visible card counter based on viewport window size
+  function getVisibleCount() {
+    return window.innerWidth <= 768 ? 1.75 : 3.25;
+  }
+
+  // Dynamic max index boundary based on visibility count
+  function getMaxIndex() {
+    return total - Math.floor(getVisibleCount());
+  }
+
   // Custom parsing formatting helper (e.g., 8430000 views -> 8.4M views)
   function formatViews(num) {
     if (!num) return '';
@@ -144,7 +151,9 @@ backBtn.addEventListener('click', () => {
   }
  
   function getCardWidth() {
-    return Math.max(260, (viewport.clientWidth - Math.floor(VISIBLE) * GAP) / VISIBLE);
+    const visible = getVisibleCount();
+    const minWidth = window.innerWidth <= 768 ? 140 : 260;
+    return Math.max(minWidth, (viewport.clientWidth - Math.floor(visible) * GAP) / visible);
   }
  
   function getSlideAmount() {
@@ -158,11 +167,11 @@ backBtn.addEventListener('click', () => {
  
   function updateButtons() {
     prevBtn.disabled = currentIndex <= 0;
-    nextBtn.disabled = currentIndex >= maxIndex;
+    nextBtn.disabled = currentIndex >= getMaxIndex();
   }
  
   function slideTo(i) {
-    currentIndex = Math.max(0, Math.min(maxIndex, i));
+    currentIndex = Math.max(0, Math.min(getMaxIndex(), i));
     viewport.scrollTo({ left: currentIndex * getSlideAmount(), behavior: 'smooth' });
     updateButtons();
   }
@@ -172,9 +181,7 @@ backBtn.addEventListener('click', () => {
  
   let snapTimer;
   viewport.addEventListener('scroll', () => {
-    // 💡 REAL-TIME BOUNDARY CHECK:
     if (fadeOverlay) {
-      // Calculate how close the user is to hitting the absolute right edge
       const distanceToRightEdge = viewport.scrollWidth - (viewport.scrollLeft + viewport.clientWidth);
       
       if (distanceToRightEdge <= 15) {
@@ -187,7 +194,7 @@ backBtn.addEventListener('click', () => {
     clearTimeout(snapTimer);
     snapTimer = setTimeout(() => {
       const idx = Math.round(viewport.scrollLeft / getSlideAmount());
-      currentIndex = Math.max(0, Math.min(maxIndex, idx));
+      currentIndex = Math.max(0, Math.min(getMaxIndex(), idx));
       updateButtons();
     }, 120);
   });
@@ -228,6 +235,7 @@ backBtn.addEventListener('click', () => {
     resizeTimer = setTimeout(() => {
       setCardWidths();
       viewport.scrollLeft = currentIndex * getSlideAmount();
+      updateButtons();
     }, 150);
   });
  

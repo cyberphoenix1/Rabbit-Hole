@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Space+Mono:wght@600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles/start.css">
-  <script src="scripts/start.js" defer></script>
+  <script src="script/start.js" defer></script>
 </head>
 
 <body>
@@ -19,8 +19,7 @@
 
   <div class="Subjects">
 
-    <label class="option" style="--accent:#38bdf8" data-subject="physics">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-physics">
+    <a class="option" style="--accent:#38bdf8" href="subjects/physics.html" data-subject="physics">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
           <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" />
@@ -30,10 +29,9 @@
         </svg>
         <span class="option-text">Physics</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#4ade80" data-subject="biology">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-biology">
+    <a class="option" style="--accent:#4ade80" href="subjects/biology.html" data-subject="biology">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
           <path d="M6 3c0 6 12 6 12 12" />
@@ -42,10 +40,9 @@
         </svg>
         <span class="option-text">Biology</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#f59e0b" data-subject="chemistry">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-chemistry">
+    <a class="option" style="--accent:#f59e0b" href="subjects/chemistry.html" data-subject="chemistry">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
           <path d="M9.5 3h5" />
@@ -56,10 +53,9 @@
         </svg>
         <span class="option-text">Chemistry</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#a855f7" data-subject="astronomy">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-astronomy">
+    <a class="option" style="--accent:#a855f7" href="subjects/astronomy.html" data-subject="astronomy">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
           <circle cx="11" cy="12" r="5.5" />
@@ -68,10 +64,9 @@
         </svg>
         <span class="option-text">Astronomy &amp; Space</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#f472b6" data-subject="mathematics">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-mathematics">
+    <a class="option" style="--accent:#f472b6" href="subjects/mathematics.html" data-subject="mathematics">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
           <path d="M8 12c-1.8 0-3.2 1.8-3.2 4S6.2 20 8 20s3.2-4 3.2-8-1.4-8-3.2-8S4.8 5.8 4.8 8" />
@@ -79,10 +74,9 @@
         </svg>
         <span class="option-text">Mathematics</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#2dd4bf" data-subject="earth">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-earth">
+    <a class="option" style="--accent:#2dd4bf" href="subjects/earth.html" data-subject="earth">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
           <circle cx="12" cy="12" r="9" />
@@ -94,10 +88,9 @@
         </svg>
         <span class="option-text">Earth &amp; Climate</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option" style="--accent:#60a5fa" data-subject="technology">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-technology">
+    <a class="option" style="--accent:#60a5fa" href="subjects/technology.html" data-subject="technology">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
           <rect x="7" y="7" width="10" height="10" rx="1.5" />
@@ -106,10 +99,9 @@
         </svg>
         <span class="option-text">Technology</span>
       </span>
-    </label>
+    </a>
 
-    <label class="option option-surprise" style="--accent:#facc15" data-subject="surprise">
-      <input type="radio" class="option-check" name="chosen-option" id="opt-surprise">
+    <a class="option option-surprise" style="--accent:#facc15" href="#" data-subject="surprise" id="surprise-link">
       <span class="option-card">
         <svg class="option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
           <rect x="4" y="4" width="16" height="16" rx="3.5" />
@@ -121,9 +113,11 @@
         </svg>
         <span class="option-text">Surprise Me</span>
       </span>
-    </label>
+    </a>
 
   </div>
+
+  <div class="page-transition" id="page-transition"></div>
 </body>
 
 </html>

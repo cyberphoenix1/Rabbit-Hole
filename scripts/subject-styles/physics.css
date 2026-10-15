@@ -1,0 +1,490 @@
+body {
+  margin: 0;
+  padding: 1vw;
+  min-height: 100vh;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  color: #e2e8f0;
+  font-family: sans-serif;
+
+  background-color: #121a2c;
+  background-image: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.10) 0%, transparent 55%);
+  background-attachment: fixed;
+}
+
+.topbar {
+  position: fixed;
+  top: 1.5vh;
+  left: 8.5vw;
+  right: 8.5vw;
+  height: 8vmin;
+
+  background-color: #1e293b;
+  border-radius: 2vw;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 10px rgba(56, 189, 248, 0.3);
+  backdrop-filter: blur(12px);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2vw;
+
+  z-index: 1000;
+
+  transform-origin: center;
+  transform: scaleX(0);
+  opacity: 0;
+  animation: topbar-expand 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+}
+
+@keyframes topbar-expand {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.brand {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-size: clamp(1rem, 0.75rem + 1vw, 1.5rem);
+  gap: 0.75vw;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.brand-name {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 0.75vw;
+}
+
+.nav-links {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 500;
+  padding: 0.75vh 1.2vw;
+  border-radius: 1.25vw;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-links:hover {
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.08);
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #0b0f19;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 1.5vw;
+  padding: 0.75vh 0.75vw;
+  margin-left: 0.5vw;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-bar:hover,
+.search-bar:focus-within {
+  border-color: rgba(56, 189, 248, 0.8);
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+}
+
+.search-input {
+  background: none;
+  border: none;
+  color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  padding: 0.25vh 0.5vw;
+  width: 160px;
+  transition: width 0.3s ease;
+}
+
+.search-input:focus {
+  width: 220px;
+}
+
+.search-input::placeholder {
+  color: #64748b;
+}
+
+.search-submit {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.search-submit:hover {
+  transform: scale(1.15);
+}
+
+.physics-page {
+  padding-top: clamp(6rem, 12vh, 9rem);
+  padding-bottom: 8vh;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.physics-header {
+  padding: 0 2vw 5vh;
+}
+
+.physics-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem);
+  margin: 0;
+
+  background-image: linear-gradient(90deg, #38bdf8 0%, #38bdf8 20%, #f1f5f9 55%, #f1f5f9 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: title-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.5s forwards;
+}
+
+@keyframes title-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.physics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding: 0 2vw;
+}
+
+.entropy-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 60vh;
+ 
+  background: rgba(255, 255, 255, 0.075);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.5);
+ 
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+              border-color 0.4s ease,
+              box-shadow 0.4s ease,
+              background 0.4s ease;
+}
+ 
+.entropy-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.12) 47%,
+    rgba(255, 255, 255, 0.07) 53%,
+    transparent 70%
+  );
+  transform: translateX(-150%);
+  z-index: 3;
+  pointer-events: none;
+}
+ 
+.entropy-card:hover {
+  transform: translateY(-8px);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: rgba(255, 255, 255, 0.065);
+  box-shadow: 0 20px 34px rgba(0, 0, 0, 0.55),
+              0 0 22px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+ 
+.entropy-card:hover::before {
+  transform: translateX(150%);
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+ 
+.entropy-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+.entropy-thumb {
+  width: 100%;
+  height: 30vh;
+  flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+ 
+.entropy-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+ 
+.entropy-card:hover .entropy-img {
+  transform: scale(1.08);
+}
+ 
+.entropy-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+ 
+.entropy-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 40%, transparent);
+}
+ 
+.entropy-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #cbd5e1;
+  margin: 0;
+}
+ 
+.entropy-prompt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+ 
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: clamp(1.15rem, 1rem + 0.9vw, 1.55rem);
+  line-height: 1.5;
+  color: var(--accent);
+  text-shadow: 0 0 20px color-mix(in srgb, var(--accent) 30%, transparent);
+  margin: 0;
+  transition: text-shadow 0.4s ease;
+}
+ 
+.entropy-card:hover .entropy-prompt {
+  text-shadow: 0 0 30px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.broken-glass {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 999;
+  pointer-events: none;
+
+  opacity: 0;
+}
+
+html.entropy-broken .entropy-card .broken-glass {
+  opacity: 1;
+}
+
+.topic-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 60vh;
+ 
+  background: rgba(30, 41, 59, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+ 
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+              border-color 0.4s ease,
+              box-shadow 0.4s ease,
+              background 0.4s ease;
+}
+ 
+.topic-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.12) 47%,
+    rgba(255, 255, 255, 0.07) 53%,
+    transparent 70%
+  );
+  transform: translateX(-150%);
+  z-index: 3;
+  pointer-events: none;
+}
+ 
+.topic-card:hover {
+  transform: translateY(-8px);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: rgba(255, 255, 255, 0.065);
+  box-shadow: 0 20px 34px rgba(0, 0, 0, 0.55),
+              0 0 22px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+ 
+.topic-card:hover::before {
+  transform: translateX(150%);
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+ 
+.topic-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+.topic-thumb {
+  width: 100%;
+  height: 30vh;
+  flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+ 
+.topic-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+ 
+.topic-card:hover .topic-img {
+  transform: scale(1.08);
+}
+ 
+.topic-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+ 
+.topic-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 40%, transparent);
+}
+ 
+.topic-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #cbd5e1;
+  margin: 0;
+}
+ 
+.topic-prompt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+ 
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: clamp(1.15rem, 1rem + 0.9vw, 1.55rem);
+  line-height: 1.5;
+  color: var(--accent);
+  text-shadow: 0 0 20px color-mix(in srgb, var(--accent) 30%, transparent);
+  margin: 0;
+  transition: text-shadow 0.4s ease;
+}
+ 
+.topic-card:hover .topic-prompt {
+  text-shadow: 0 0 30px color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+@media (max-width: 1024px) {
+  .topbar {
+    display: none;
+  }
+
+  .physics-page {
+    padding-top: 4vh;
+  }
+}
+
+@media (max-width: 640px) {
+  .physics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar,
+  .physics-title {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

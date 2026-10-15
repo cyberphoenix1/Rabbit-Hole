@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+
+    <title>Physics</title>
+    <link rel="stylesheet" href="physics.css">
+    <script>
+      if (localStorage.getItem('rabbitHole:entropyGlassBroken') === '1') {
+        document.documentElement.classList.add('entropy-broken');
+      }
+    </script>
+</head>
+<body>
+  <nav class="topbar">
+    <a href="#" class="brand">
+      <span class="brand-logo">🌀</span>
+      <span class="brand-name">Rabbit Hole</span>
+    </a>
+
+    <div class="navigation">
+      <a href="#" class="nav-links">Library</a>
+      <a href="#" class="nav-links">Innovation</a>   
+      <a href="#" class="nav-links">Discussion</a>
+
+      <form class="search-bar" action="/search" method="get">
+        <input type="text" class="search-input" placeholder="Search the Vortex..." aria-label="Search">
+        <button type="submit" class="search-submit">🔍</button>
+      </form>
+    </div>
+  </nav>
+
+  <main class="physics-page">
+    <header class="physics-header">
+      <h1 class="physics-title">Physics</h1>
+    </header>
+
+    <div class="physics-grid" id="physics-grid">
+      <a class="entropy-card" href="entropy.html" style="--accent:#38bdf8" id="entropy-card">
+        <div class="entropy-thumb">
+          <img class="entropy-img" src="images/subtopic-placeholder.jpg" alt="">
+        </div>
+        <div class="entropy-body">
+          <span class="entropy-tag">Thermodynamics</span>
+          <h3 class="entropy-title">Entropy</h3>
+          <p class="entropy-prompt">A question that makes someone want to click.</p>
+        </div>
+
+        <img class="broken-glass" src="images/cracked-glass.png" alt="broken-glass-overlay"">
+      </a>
+
+      <a class="topic-card" href="#" style="--accent:#38bdf8">
+        <div class="topic-thumb">
+          <img class="topic-img" src="images/subtopic-placeholder.jpg" alt="">
+        </div>
+        <div class="topic-body">
+          <span class="topic-tag">Category</span>
+          <h3 class="topic-title">Subtopic Name</h3>
+          <p class="topic-prompt">A question that makes someone want to click.</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <script src="physics.js" defer></script>
+</body>
+</html>

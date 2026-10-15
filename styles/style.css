@@ -1,7 +1,7 @@
 body {
   background-color: #0b0f19;
   margin: 0;
-  padding: 20px;
+  padding: 1vw;
   color: #e2e8f0;
   font-family: sans-serif;
   min-height: 100vh;
@@ -155,6 +155,8 @@ body {
     display: none;
 }
 
+/* Quote Section */
+
 .quote {
     position: relative;
     display: flex;
@@ -234,10 +236,12 @@ body {
     }
 }
 
+/* Curiosity Box */
+
 .curiosity-box {
     margin-top: 15vh;
-    margin-left: -20px;
-    margin-right: -20px;
+    margin-left: -1vw;
+    margin-right: -1vw;
     background-color: #000000;
     padding: clamp(4vh, 3vh + 0.5rem, 6vh) 9vw;
     border-top: 1px solid rgba(189, 0, 255, 0.25);
@@ -428,6 +432,8 @@ body {
     color: #e2e8f0;
 }
 
+/* Reveal Panel */
+ 
 .reveal-panel {
     position: absolute;
     top: 0;
@@ -576,6 +582,8 @@ body {
     margin: 0;
 }
 
+/* Innovation Section */
+
 .innovation-section {
   padding: 8vh 9vw;
   background: radial-gradient(circle at 80% 20%, #111827 0%, #0b0f19 100%);
@@ -592,7 +600,7 @@ body {
 
 .innovation-title {
   font-family: 'Syncopate', sans-serif;
-  font-size: 2.2rem;
+  font-size: clamp(1.6rem, 0.9778rem + 0.8889vw, 2.6rem);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -796,7 +804,7 @@ body {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  height: 3.1rem;
+  height: 3.1rem; 
 }
 
 .video-card:hover .card-title {
@@ -871,41 +879,6 @@ body {
     height: 32px;
   }
 
-  .bottom-learn-dropdown {
-    display: none;
-    position: absolute;
-    bottom: calc(100% + 0.75rem);
-    left: 50%;
-    transform: translateX(-50%);
-    min-width: 170px;
-    background-color: #1e293b;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    border-radius: 0.85rem;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 15px rgba(56, 189, 248, 0.2);
-    padding: 0.5rem 0;
-    z-index: 1010;
-  }
-
-  .bottom-learn-dropdown.open {
-    display: block;
-  }
-
-  .bottom-learn-dropdown a {
-    display: block;
-    text-align: center;
-    color: #e2e8f0;
-    text-decoration: none;
-    font-family: 'Inter', sans-serif;
-    font-size: 0.9rem;
-    padding: 0.65rem 1.25rem;
-    transition: background-color 0.2s ease, color 0.2s ease;
-  }
-
-  .bottom-learn-dropdown a:hover {
-    background-color: #0b0f19;
-    color: #38bdf8;
-  }
-
   .bottom-nav-overlay {
     display: none;
     position: fixed;
@@ -919,6 +892,10 @@ body {
   .bottom-nav-overlay.active {
     display: block;
   }
+
+  .slider-btn {
+    width: 24px;
+    height: 24px;
 }
 
 @media (max-width: 768px) {

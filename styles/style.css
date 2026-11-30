@@ -9,6 +9,8 @@ body {
   overflow-x: hidden;
 }
 
+/* Top Navbar (not for phones) */
+
 .topbar {
     position: fixed;
     top: 1.5vh;
@@ -146,6 +148,8 @@ body {
 .search-submit:hover {
     transform: scale(1.15);
 }
+
+/* Hiding the phone only bottom navbar */
 
 .bottom-nav {
     display: none;
@@ -418,7 +422,7 @@ body {
 
 .option-text {
     font-family: 'Inter', sans-serif;
-    font-size: clamp(0.8rem, 0.5778rem + 0.8889vw, 2rem);
+    font-size: clamp(1.05rem, 0.5778rem + 0.8889vw, 2rem);
     font-weight: 500;
     color: #64748b;
     transition: color 0.2s ease;
@@ -804,7 +808,7 @@ body {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  height: 3.1rem; 
+  height: 3.1rem; /* Unit should not be changed as a JS Script is attached to it */
 }
 
 .video-card:hover .card-title {
@@ -896,6 +900,7 @@ body {
   .slider-btn {
     width: 24px;
     height: 24px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -908,7 +913,7 @@ body {
   }
 }
 
-  @media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
     .quotation-mark,
     .quote-text,
     .quote-author {

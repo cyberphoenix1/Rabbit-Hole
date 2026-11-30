@@ -7,13 +7,13 @@
   // uses. Update the bg value here whenever a subject page's actual
   // background changes, or the transition color will no longer match it.
   const pages = {
-    physics:     { href: 'physics.html',     bg: '#121a2c' },
-    biology:     { href: 'biology.html',     bg: '#121a2c' },
-    chemistry:   { href: 'chemistry.html',   bg: '#121a2c' },
-    astronomy:   { href: 'astronomy.html',   bg: '#121a2c' },
-    mathematics: { href: 'mathematics.html', bg: '#121a2c' },
-    earth:       { href: 'earth.html',       bg: '#121a2c' },
-    technology:  { href: 'technology.html',  bg: '#121a2c' }
+    physics:     { href: 'subjects/physics.html',     bg: '#121a2c' },
+    biology:     { href: 'subjects/biology.html',     bg: '#121a2c' },
+    chemistry:   { href: 'subjects/chemistry.html',   bg: '#121a2c' },
+    astronomy:   { href: 'subjects/astronomy.html',   bg: '#121a2c' },
+    mathematics: { href: 'subjects/mathematics.html', bg: '#121a2c' },
+    earth:       { href: 'subjects/earth.html',       bg: '#121a2c' },
+    technology:  { href: 'subjects/technology.html',  bg: '#121a2c' }
   };
 
   // Used if a card's subject isn't found in the map above.
